@@ -1,0 +1,53 @@
+{
+  "updated_at": "2026-12-14 20:31 UTC",
+  "datasets": [
+    {
+      "name": "remote_ai_tech_salaries_live",
+      "rows": 112,
+      "columns": [
+        "source",
+        "title",
+        "company",
+        "location",
+        "salary_min_usd",
+        "salary_max_usd",
+        "tags",
+        "url",
+        "published_at"
+      ],
+      "csv": "remote_ai_tech_salaries_live.csv",
+      "jsonl": "remote_ai_tech_salaries_live.jsonl"
+    },
+    {
+      "name": "saas_pricing_benchmarks_live",
+      "rows": 12,
+      "columns": [
+        "url",
+        "status_code",
+        "title",
+        "prices_detected",
+        "has_free_tier",
+        "has_enterprise",
+        "fingerprint",
+        "captured_at"
+      ],
+      "csv": "saas_pricing_benchmarks_live.csv",
+      "jsonl": "saas_pricing_benchmarks_live.jsonl"
+    },
+    {
+      "name": "hn_b2b_painpoints_live",
+      "rows": 26,
+      "columns": [
+        "object_id",
+        "title",
+        "author",
+        "points",
+        "num_comments",
+        "url",
+        "created_at"
+      ],
+      "csv": "hn_b2b_painpoints_live.csv",
+      "jsonl": "hn_b2b_painpoints_live.jsonl"
+    }
+  ]
+}
