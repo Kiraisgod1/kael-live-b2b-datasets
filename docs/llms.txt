@@ -1,0 +1,9 @@
+# Kael Live B2B Datasets
+
+> Weekly auto-updated open B2B datasets covering SaaS pricing benchmarks, remote AI/Python compensation, and Hacker News B2B pain-point signals.
+
+## Public Dataset Feeds & Mirrors
+- [GitHub Pages Portal](https://kiraisgod1.github.io/kael-live-b2b-datasets/): Interactive browser preview and direct CSV/JSONL downloads.
+- [HuggingFace Dataset](https://huggingface.co/datasets/daviddubai/kael-live-b2b-datasets): Programmatic Parquet/CSV access (`datasets` library compatible).
+- [Kaggle Dataset](https://www.kaggle.com/datasets/trabajogooglepro/kael-live-b2b-saas-pricing-and-ai-jobs-2026): Publicly indexed Kaggle bundle updated with schema summaries.
+- [GitHub Repository](https://github.com/Kiraisgod1/kael-live-b2b-datasets): Raw CSV, JSONL, and weekly GitHub Actions automation scripts.
