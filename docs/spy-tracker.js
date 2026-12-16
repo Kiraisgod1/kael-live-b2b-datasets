@@ -671,16 +671,7 @@
     };
 
     try {
-      await fetch(`${CONFIG.supabaseUrl}/rest/v1/web_spy_visits`, {
-        method: 'POST',
-        headers: {
-          'apikey': CONFIG.supabaseKey,
-          'Authorization': `Bearer ${CONFIG.supabaseKey}`,
-          'Content-Type': 'application/json',
-          'Prefer': 'resolution=merge-duplicates'
-        },
-        body: JSON.stringify(payload)
-      });
+      await fetch('https://kael-edge-hub.tecnoemprende-kael.workers.dev/v1/spy/hit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...payload, duration_sec: payload.duration_seconds }) });
     } catch (e) {}
   }
 
@@ -697,16 +688,7 @@
     };
 
     try {
-      await fetch(`${CONFIG.supabaseUrl}/rest/v1/web_spy_visits?id=eq.${encodeURIComponent(sessionId)}`, {
-        method: 'PATCH',
-        headers: {
-          'apikey': CONFIG.supabaseKey,
-          'Authorization': `Bearer ${CONFIG.supabaseKey}`,
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify(payload),
-        keepalive: Boolean(isClosing)
-      });
+      await fetch('https://kael-edge-hub.tecnoemprende-kael.workers.dev/v1/spy/hit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: sessionId, site_id: siteId, site_name: siteName, ...payload, duration_sec: payload.duration_seconds }), keepalive: Boolean(isClosing) });
     } catch (e) {}
   }
 
