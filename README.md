@@ -38,4 +38,6 @@ Need live on-demand refreshes instead of static weekly CSVs? Use our live automa
 - **RapidAPI Hub (`BASIC $19/mo` / `PRO $0/mo`):** Search **`Kael B2B SaaS & HN Signals Intel API`** on RapidAPI Hub.
 
 ### 3. Free Browser Extension (`100%` Local, Zero Tracking)
-- **Kael SaaS X-Ray: Tech & Pricing Inspector:** https://kiraisgod1.github.io/kael-saas-xray-extension/
+- **Install on Firefox Add-ons (Verified Official Store):** https://addons.mozilla.org/en-US/firefox/addon/kael-saas-xray-inspector/
+- **Kael SaaS X-Ray Portal & Edge ZIP:** https://kiraisgod1.github.io/kael-saas-xray-extension/
+- **M8ven Trust Index (`kael-apify-mcp-factory`):** [![M8ven Trust Score](https://m8ven.ai/badge/mcp/kiraisgod1/kael-apify-mcp-factory)](https://m8ven.ai/mcp/kiraisgod1/kael-apify-mcp-factory?s=readme)
